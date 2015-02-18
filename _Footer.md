@@ -1,1 +1,1 @@
-© 2015 Jerrick Davis
+© 2015 The Decorum Linux Project

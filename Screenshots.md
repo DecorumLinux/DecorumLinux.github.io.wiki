@@ -3,7 +3,7 @@ Screenshots!
 <br>Official Press Photo<br>
 ![Decorum Linux Files Application](https://raw.githubusercontent.com/DecorumLinux/DecorumLinux.github.io/master/photos/files.png)
 <br>File Manager<br>
-![Noise Music Player with Material Design Theme (incomplete)](https://raw.githubusercontent.com/DecorumLinux/DecorumLinux.github.io/master/photos/Music.png)
+![Noise Music Player with Material Design Theme (incomplete)](https://raw.githubusercontent.com/DecorumLinux/DecorumLinux.github.io/master/photos/music.png)
 <br>Noise Music Player with Material Design Theme (incomplete)<br>
 ![Settings Application (Roboto Slab)](https://raw.githubusercontent.com/DecorumLinux/DecorumLinux.github.io/master/photos/robotoslab.png)
 <br>Settings Application (Roboto Slab)<br>

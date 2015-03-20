@@ -12,4 +12,4 @@ Anything else [here](mailto:jerrick.davis.97@gmail.com?subject=DecorumEtc)
 More things will be here later <br>
 WANT TO HELP? <br>
 Email me!<br>
-jerrick.davis.97@gmail.com
+[here](mailto:jerrick.davis.97@gmail.com?subject=DecorumHelp)

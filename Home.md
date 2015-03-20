@@ -1,5 +1,6 @@
 ![](https://raw.githubusercontent.com/DecorumLinux/DecorumLinux.github.io/master/screenshots/photos/Logo.png)<br>
-<br># Welcome to the Decorum wiki! <br>
+<br>
+# Welcome to the Decorum wiki!
 ## Alpha 1 has Arrived 
 ### Go download on our home [page](http://decorumlinux.github.io/)!<br> 
 [Install Directions](https://help.ubuntu.com/community/Installation/FromUSBStick) - Courtesy Ubuntu Community <br>

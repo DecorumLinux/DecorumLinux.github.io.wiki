@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/DecorumLinux/DecorumLinux.github.io/master/photos/Logo.png)
+![](https://raw.githubusercontent.com/DecorumLinux/DecorumLinux.github.io/master/screenshots/photos/Logo.png)
 <br>Welcome to the DecorumLinux wiki! <br>
 More things will be here later <br>
 WANT TO HELP? <br>
